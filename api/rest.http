@@ -1,0 +1,24 @@
+@url = https://dev.orderzone.net/webservice_ionic/oraApiNew
+
+###
+POST {{url}}/applogin HTTP/1.1
+Content-Type: application/json
+
+{
+    "login_email": "bongpooh939@gmail.com",
+    "login_password": "12345678"
+}
+
+###
+POST {{url}}/menu_category_list_new HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer 106|VeW6S2rDltgyLWn4eGJpzmfCzBGBxYAafqxCKaiR4b82b3f0
+
+{
+    "lat": 1,
+    "long": 1,
+    "userid": 171,
+    "resid": 171,
+    "nextpage": 0,
+    "maincatid": 0
+}
